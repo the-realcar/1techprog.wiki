@@ -1,6 +1,6 @@
 Welcome to the 1techprog wiki!
 <!DOCTYPE html>
-<htmn lang="pl">
+<html lang="pl">
     <head>
         <meta charset="UTF8">
         <title>Strona glowna</title>
@@ -17,4 +17,4 @@ Welcome to the 1techprog wiki!
         <img src="https://imgs.search.brave.com/XqN9A-H43VTr_PF2SPNEQZZ-Q6H9N82zHjxojTnRrhU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzVkL2Ez/LzYwLzVkYTM2MGM5/OGI5YWYwYWQ3MDlm/ZTE4NjA2OTkyMjI5/LmpwZw" width="25%">
         <h2>Zycze milego dnia &#x1F600;</h3>
     </body>
-</htmn>
+</html>
